@@ -1,6 +1,6 @@
 # Using the Pre-Trained FSP-Net
 
-The network has been trained on a simple 5-parameter model from Xspec, _TBabs(simplcutx_$\otimes$_ezdiskbb)_.  
+The network has been trained on a simple 5-parameter model from Xspec, _TBabs(simplcutx_\otimes_ezdiskbb)_.  
 Therefore, weights are provided if this is the desired model for parameter prediction.
 
 There is a configuration file, `config.yaml` that has several variables that can be changed.
