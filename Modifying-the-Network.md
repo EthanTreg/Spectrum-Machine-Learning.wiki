@@ -98,7 +98,7 @@ Going from 3D to 2D, `reshape` will use `output = [-1]`
 
 # Optimising Hyperparameters using Optuna
 
-Network optimisation using Optuna has been implemented in an early state;
+Network optimisation using [Optuna](https://optuna.org/) has been implemented in an early state;
 however, it is currently not very modular;
 therefore, it will likely require extra work to make it compatible
 with different optimisation methods.  
