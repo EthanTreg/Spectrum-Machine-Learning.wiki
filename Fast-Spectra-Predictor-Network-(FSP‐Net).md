@@ -2,12 +2,13 @@
 
 * Install dependencies:  
 `pip install -r requirements.txt`  
-* PyTorch's dependencies[^1]:  
+* PyTorch's dependencies<sup>1</sup>:  
   NVIDIA GPU with [CUDA Toolkit](https://developer.nvidia.com/cuda-toolkit-archive) ~= v11.6
-  [^1]: Only required for use with NVIDIA GPU
-* PyXspec dependency[^2]:  
+* PyXspec dependency<sup>2</sup>:  
   Xspec from [HEASoft](https://heasarc.gsfc.nasa.gov/lheasoft/install.html) provided by NASA
-  [^2]: Only required if using `synthesize_spectra.py` or `spectrum_fit.py`&rarr;`pyxspec_test`
+
+<sup>1</sup><sub><sup>Only required for use with NVIDIA GPU</sup></sub>  
+<sup>2</sup><sub><sup>Only required if using `synthesize_spectra.py` or `spectrum_fit.py`&rarr;`pyxspec_test`</sup></sub>
 
 # Description
 
@@ -15,7 +16,9 @@ FSP-Net is an autoencoder with two halves: an encoder (blue box) and a decoder (
 The encoder is used to predict spectral parameters from spectra,
 while the decoder reconstructs spectra from spectral parameters.
 
-![Diagram showing the encoder and decoder that make up the autoencoder](./FSP-Net.png)
+![Diagram showing the encoder and decoder that make up the autoencoder]([[./FSP-Net.png]])
+![Diagram showing the encoder and decoder that make up the autoencoder](../blob/master/FSP-Net.png?raw=true)
+
 
 # System Specification
 
