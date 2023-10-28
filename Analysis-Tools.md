@@ -1,7 +1,7 @@
 There are several functions included that can help with training the network and
 measuring the performance.
 
-### 4.1 Plotting Reconstructions and Loss per Epoch
+# Plotting Reconstructions and Loss per Epoch
 
 The module `fspnet.utils.plots` contains the function `plot_training`,
 which will plot the reconstructions and losses per epoch for a network.  
@@ -21,7 +21,7 @@ decoder_return = training(...)
 plot_training('Decoder', config['output']['plots-directory'], *decoder_return)
 ```
 
-### 4.2 Comparing Parameter Predictions Against Fitted Parameters
+# Comparing Parameter Predictions Against Fitted Parameters
 
 If you have previously fitted parameters,
 you can compare the performance of the network for each parameter using the functions
@@ -71,7 +71,7 @@ plot_param_pairs(
 )
 ```
 
-### 4.3 Calculating & Plotting the Saliency
+# Calculating & Plotting the Saliency
 
 Saliency maps can be used to infer the influence of the input on the output.  
 This can be useful to see what the network is trying to improve the most,
@@ -100,7 +100,7 @@ saliency_output = autoencoder_saliency(e_loaders[1], encoder, decoder)
 plot_saliency(plots_dir, *saliency_output)
 ```
 
-### 4.4 Getting the PGStatistics of the Encoder
+# Getting the PGStatistics of the Encoder
 
 To measure the performance of the encoder,
 `pyxspec_test` from `fspnet.utils.training` can be used to generate a reduced Poisson data,
