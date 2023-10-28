@@ -10,7 +10,7 @@ by training the network as an autoencoder.
 
 Synthetic spectra is generated using Xspec with the model that you want to fit.  
 This can be done independently; however, the data needs to meet the requirements as mentioned in
-[Data Requirements](wiki/How-to-Use#data-requirements).  
+[Data Requirements](How-to-Use#data-requirements).  
 Alternatively, the script `synthesize_spectra.py` can be used to generate the spectra for you.
 
 1. Configure settings in `synthesize-spectra`:
