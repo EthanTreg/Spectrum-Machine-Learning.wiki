@@ -145,7 +145,7 @@ Both networks should now be trained and their states should be saved to `network
 with the file name `Decoder V8_2.pth` & `Encoder V8_2.pth`.
 
 To generate the spectra parameter predictions, go to section
-[Fitting the Data](https://github.com/EthanTreg/Spectrum-Machine-Learning/blob/master/README.md#314-fitting-the-data),
+[Fitting the Data](How-to-Use#fitting-the-data),
 but replace `encoder-load` with 2.
 
 # Running Scripts via Command Line
