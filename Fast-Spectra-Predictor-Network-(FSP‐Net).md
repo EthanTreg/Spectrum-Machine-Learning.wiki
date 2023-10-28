@@ -16,7 +16,6 @@ FSP-Net is an autoencoder with two halves: an encoder (blue box) and a decoder (
 The encoder is used to predict spectral parameters from spectra,
 while the decoder reconstructs spectra from spectral parameters.
 
-![Diagram showing the encoder and decoder that make up the autoencoder]([[./FSP-Net.png]])
 ![Diagram showing the encoder and decoder that make up the autoencoder](../blob/master/FSP-Net.png?raw=true)
 
 
@@ -27,13 +26,14 @@ The system specs used to develop the network are:
 * CPU: Intel 6C/12T, 2.6 GHz - 5 GHz (i7-10750H)
 * GPU: NVIDIA 4 GB VRAM, 1035 - 1200 MHz (1650 Ti Max-Q)
 
-NVIDIA GPUs with more than 1 GB of VRAM[^3] are highly recommended.  
+NVIDIA GPUs with more than 1 GB of VRAM<sup>3</sup> are highly recommended.  
 All CPUs that can run PyTorch should work fine but will be significantly slower.  
 The code has not been developed for other brands of GPUs or NPUs,
 so it won't take advantage of them.  
 SSDs are also highly recommended as this can speed up data loading times.
-[^3]: If your NVIDIA GPU has less than 1 GB of VRAM,
-set `kwargs={}` in `spectrum_fit.py`&rarr;`initialization`
+
+<sup>3</sup><sub><sup>If your NVIDIA GPU has less than 1 GB of VRAM,
+set `kwargs={}` in `spectrum_fit.py`&rarr;`initialization`</sup></sub>
 
 # Training Times
 Training the decoder for 200 epochs with 100,000 spectra
