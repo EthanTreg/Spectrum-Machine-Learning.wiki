@@ -10,7 +10,7 @@ by training the network as an autoencoder.
 
 Synthetic spectra is generated using Xspec with the model that you want to fit.  
 This can be done independently; however, the data needs to meet the requirements as mentioned in
-[Data Requirements](How-to-Use#data-requirements).  
+[Data Requirements](Using-the-Pre‐Trained-FSP‐Net#data-requirements).  
 Alternatively, the script `synthesize_spectra.py` can be used to generate the spectra for you.
 
 1. Configure settings in `synthesize-spectra`:
@@ -145,7 +145,7 @@ Both networks should now be trained and their states should be saved to `network
 with the file name `Decoder V8_2.pth` & `Encoder V8_2.pth`.
 
 To generate the spectra parameter predictions, go to section
-[Fitting the Data](How-to-Use#fitting-the-data),
+[Fitting the Data](Using-the-Pre‐Trained-FSP‐Net#fitting-the-data),
 but replace `encoder-load` with 2.
 
 # Running Scripts via Command Line
